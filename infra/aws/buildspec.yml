@@ -1,0 +1,20 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - cd backend
+      - npm install
+  build:
+    commands:
+      - npm test || true
+      - cd ..
+      - zip -r app.zip backend frontend package.json docker-compose.yml || true
+artifacts:
+  files:
+    - app.zip
+    - backend/**/*
+    - frontend/**/*
+    - package.json

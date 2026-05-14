@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevOps Practical App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Windows 11 DevOps Exercises</p>
+        <h1>DevOps Practical App</h1>
+        <p class="subtitle">Frontend + backend sample used for Docker, Compose, Kubernetes, Nginx, HAProxy, SSL/TLS, and AWS exercises.</p>
+        <div class="actions">
+          <button id="refresh" type="button">Refresh API Status</button>
+          <a href="/api" target="_blank" rel="noreferrer">Open API</a>
+        </div>
+      </section>
+
+      <section class="status-panel" aria-live="polite">
+        <h2>Backend Status</h2>
+        <pre id="status">Loading...</pre>
+      </section>
+
+      <section class="interactive-section">
+        <h2>Interactive Features</h2>
+        
+        <div class="counter-widget">
+          <h3>Counter</h3>
+          <div class="counter-display" id="counter">0</div>
+          <div class="button-group">
+            <button id="decrementBtn" class="btn-action">−</button>
+            <button id="incrementBtn" class="btn-action">+</button>
+            <button id="resetBtn" class="btn-secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="todo-widget">
+          <h3>Todo List</h3>
+          <div class="todo-input-group">
+            <input id="todoInput" type="text" placeholder="Add a new task..." />
+            <button id="addTodoBtn" class="btn-action">Add</button>
+          </div>
+          <ul id="todoList" class="todo-items"></ul>
+        </div>
+
+        <div class="color-widget">
+          <h3>Theme Switcher</h3>
+          <div class="color-buttons">
+            <button id="lightBtn" class="theme-btn active" data-theme="light">Light</button>
+            <button id="darkBtn" class="theme-btn" data-theme="dark">Dark</button>
+            <button id="autoBtn" class="theme-btn" data-theme="auto">Auto</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

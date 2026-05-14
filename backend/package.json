@@ -1,0 +1,16 @@
+﻿{
+  "name": "devops-practical-backend",
+  "version": "1.0.0",
+  "description": "Backend API for 12 Windows 11 DevOps practical exercises",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --check server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.731.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

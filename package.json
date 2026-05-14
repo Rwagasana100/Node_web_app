@@ -1,0 +1,13 @@
+{
+  "name": "devops-practical-workspace",
+  "version": "1.0.0",
+  "description": "Workspace for 12 Windows 11 DevOps practical exercises",
+  "private": true,
+  "scripts": {
+    "backend": "npm --prefix backend start",
+    "compose:up": "docker compose up --build",
+    "compose:down": "docker compose down -v",
+    "k8s:apply": "kubectl apply -f infra/k8s",
+    "k8s:delete": "kubectl delete -f infra/k8s --ignore-not-found"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+backend/node_modules/
+npm-debug.log*
+.env
+*.pem
+*.zip
+s3-public-policy.json
+.elasticbeanstalk/

@@ -1,0 +1,28 @@
+﻿services:
+  backend:
+    build:
+      context: ./backend
+    image: devops-practical-backend:latest
+    container_name: devops-practical-backend
+    environment:
+      PORT: "3000"
+      APP_VERSION: "v1-compose"
+      MESSAGE: "Hello from Docker Compose backend"
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+    image: devops-practical-frontend:latest
+    container_name: devops-practical-frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8080:80"
